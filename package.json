@@ -1,0 +1,1 @@
+{"bin":{"dex-pair-price":"src/cli.js"},"description":"Uniswap V2 pair spot price from getReserves via manual eth_call — zero dependencies","engines":{"node":">=18"},"keywords":["uniswap","dex","amm","getReserves","ethereum"],"license":"MIT","main":"src/index.js","name":"dex-pair-price","scripts":{"start":"node src/cli.js","test":"node --test"},"type":"module","version":"0.1.0"}
